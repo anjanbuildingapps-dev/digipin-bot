@@ -14,10 +14,11 @@
   "dependencies": {
     "cors": "^2.8.5",
     "digipin": "file:",
-    "dotenv": "^16.4.7",
+    "dotenv": "^16.6.1",
     "express": "^5.1.0",
     "morgan": "^1.10.0",
     "swagger-ui-express": "^5.0.1",
+    "twilio": "^5.8.0",
     "yaml": "^2.7.1",
     "yamljs": "^0.3.0"
   }
